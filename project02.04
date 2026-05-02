@@ -1,0 +1,29 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace project02._2
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.Write("Base: ");
+            double baseR = double.Parse(Console.ReadLine());
+
+            Console.Write("Altura: ");
+            double altura = double.Parse(Console.ReadLine());
+
+            double area = baseR * altura;
+
+            Console.WriteLine("Área: " + area);
+
+            if (area > 100)
+                Console.WriteLine("Terreno grande");
+            Console.ReadKey();
+
+        }
+    }
+}

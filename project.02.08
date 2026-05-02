@@ -1,0 +1,51 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace project._02._08
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.Write("Digite o valor A: ");
+            double a = double.Parse(Console.ReadLine());
+
+            Console.Write("Digite o valor B: ");
+            double b = double.Parse(Console.ReadLine());
+
+            Console.Write("Digite o valor C: ");
+            double c = double.Parse(Console.ReadLine());
+
+            double maior = a;
+
+            if (b > maior) maior = b;
+            if (c > maior) maior = c;
+
+            double tolerancia = 0.0001;
+            bool ehRetangulo = false;
+
+            if (maior == a)
+            {
+                ehRetangulo = Math.Abs((a * a) - (b * b + c * c)) < tolerancia;
+            }
+            else if (maior == b)
+            {
+                ehRetangulo = Math.Abs((b * b) - (a * a + c * c)) < tolerancia;
+            }
+            else
+            {
+                ehRetangulo = Math.Abs((c * c) - (a * a + b * b)) < tolerancia;
+            }
+
+            if (ehRetangulo)
+                Console.WriteLine("Forma um triângulo retângulo");
+            else
+                Console.WriteLine("Não forma um triângulo retângulo");
+
+            Console.ReadKey();
+        }
+    }
+}

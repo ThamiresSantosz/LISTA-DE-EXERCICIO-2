@@ -1,0 +1,35 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace project02._1
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.Write("Digite o primeiro valor: ");
+            int a = int.Parse(Console.ReadLine());
+
+            Console.Write("Digite o segundo valor: ");
+            int b = int.Parse(Console.ReadLine());
+
+            if (a > b)
+            {
+                Console.WriteLine("Maior: " + a);
+            }
+            else if (b > a)
+            {
+                Console.WriteLine("Maior: " + b);
+            }
+            else
+            {
+                Console.WriteLine("Valores iguais");
+            }
+
+            Console.ReadKey();
+        }
+    }
+}

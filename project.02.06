@@ -1,0 +1,33 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace project._02._06
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.Write("Peso (kg): ");
+            double peso = double.Parse(Console.ReadLine());
+
+            Console.Write("Altura (m): ");
+            double altura = double.Parse(Console.ReadLine());
+
+            double r = peso / (altura * altura);
+
+            Console.WriteLine("IMC: " + r);
+
+            if (r < 20)
+                Console.WriteLine("Abaixo do peso");
+            else if (r < 25)
+                Console.WriteLine("Peso ideal"); // use virgula na altura//
+            else
+                Console.WriteLine("Acima do peso");
+
+            Console.ReadLine();
+        }
+    }
+}

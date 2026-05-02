@@ -1,0 +1,44 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace project02._2
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.Write("Digite o primeiro valor: ");
+            int a = int.Parse(Console.ReadLine());
+
+            Console.Write("Digite o segundo valor: ");
+            int b = int.Parse(Console.ReadLine());
+
+            Console.Write("Digite o terceiro valor: ");
+            int c = int.Parse(Console.ReadLine());
+
+            int maior = a;
+
+            if (b > maior)
+                maior = b;
+
+            if (c > maior)
+                maior = c;
+
+            Console.WriteLine("Maior: ");
+
+            if (a == maior)
+                Console.WriteLine(a);
+
+            if (b == maior)
+                Console.WriteLine(b);
+
+            if (c == maior)
+                Console.WriteLine(c);
+
+            Console.ReadKey();
+        }
+    }
+}

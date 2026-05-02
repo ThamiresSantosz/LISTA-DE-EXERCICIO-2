@@ -1,0 +1,38 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace project._02._11
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.Write("Digite a nota da P1: ");
+            double p1 = double.Parse(Console.ReadLine());
+
+            double p2 = (15 - p1) / 2;
+
+            Console.WriteLine("\nVocê precisa tirar na P2: " + p2.ToString("F2"));
+
+            // Situações especiais
+            if (p2 > 10)
+            {
+                Console.WriteLine("Situação: Impossível passar");
+            }
+            else if (p2 <= 0)
+            {
+                Console.WriteLine("Situação: Já está aprovado");
+            }
+            else
+            {
+                Console.WriteLine("Situação: Ainda precisa fazer a P2");
+            }
+
+            Console.WriteLine("\nPressione qualquer tecla para sair...");
+            Console.ReadKey();
+        }
+    }
+}

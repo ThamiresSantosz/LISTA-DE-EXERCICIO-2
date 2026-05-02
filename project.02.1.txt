@@ -1,0 +1,33 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace Projeto02
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            int x;
+            int z;
+
+            Console.Write("Digite o primeiro valor: ");
+            x = int.Parse(Console.ReadLine());
+
+            Console.Write("Digite o segundo valor: ");
+            z = int.Parse(Console.ReadLine());
+
+            if (x > z)
+            {
+                Console.WriteLine("o primeiro valor é maior");
+            }
+            else
+            {
+                Console.WriteLine("o segundo valor é maior");
+            }
+        }
+    }
+}
+
